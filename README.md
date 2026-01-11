@@ -1,6 +1,6 @@
 # buzzline
 
-A new Flutter project.
+BuzzLine is dynamic news mobile app that fetches and displays real-time articles from global sources via a RESTful API
 
 ## Getting Started
 
